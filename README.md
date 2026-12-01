@@ -1,6 +1,6 @@
 <div align="center">
   <h2>Hello</h2>
-  I'm Mher DeLight. High school student, been programming since I was 9.
+  I'm Mher DeLight. High school student.
   <div align="left">
       <details open align="left">
           <summary><h3>I'm:</h3></summary>
